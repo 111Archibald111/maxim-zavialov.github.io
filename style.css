@@ -2,7 +2,6 @@
 html, body {
     margin: 0;
     padding: 0;
-    /* Убрал height: 100%, чтобы контент не вылезал за экран */
 }
 
 body {
@@ -17,9 +16,7 @@ body {
     box-sizing: border-box;
 }
 
-/* =========================================
-   ШАПКА И МЕНЮ
-   ========================================= */
+/* ШАПКА И МЕНЮ*/
 .header { 
     display: flex; 
     justify-content: space-between; 
@@ -36,8 +33,8 @@ body {
     background: #777; 
     padding: 15px 0; 
     width: 100%; 
-    position: relative; /* Добавили */
-    z-index: 100;       /* Добавили - меню всегда сверху */
+    position: relative; /* Добавил */
+    z-index: 100;       /* Добавил - меню всегда сверху */
 }
 .nav-bar ul { 
     list-style: none; 
@@ -52,7 +49,7 @@ body {
 
 /* ОБЕРТКА ДЛЯ ФОНА И КОНТЕНТА */
 .page-wrapper {
-    flex: 1; /* Заставляет обертку растягиваться между шапкой и подвалом */
+    flex: 1; /* растягивает между шапкой и подвалом */
     position: relative; 
     display: flex;
     flex-direction: column;
@@ -65,7 +62,7 @@ body {
     top: 0;
     left: 0;
     width: 100%; 
-    height: 100%; /* Растягиваем на 100% высоты обертки */
+    height: 100%; /* Растягивает на 100% высоты обертки */
     background: white; /* Белый фон на всю высоту */
     overflow: hidden; 
     z-index: 1; /* Отправляем назад */
@@ -87,7 +84,7 @@ body {
     z-index: 10; 
     flex: 1; 
     max-width: 1300px; 
-    margin: 40px auto; /* Вот эти 40px сверху и снизу дают лишнюю высоту */
+    margin: 40px auto; /* Коррекция высоты */
     padding: 40px; 
     background: white;
     border-radius: 8px;
@@ -95,7 +92,7 @@ body {
     width: 95%; 
 }
 
-/* Сетка внутри главной страницы (Серая панель + текст) */
+/* Сетка */
 .content-grid {
     display: grid;
     grid-template-columns: 300px 1fr; 
@@ -113,9 +110,8 @@ body {
 .text-content h3 { color: #555; margin-top: 5px; margin-bottom: 20px; font-weight: bold; }
 .text-content p { font-size: 15px; line-height: 1.6; color: #444; text-align: justify; margin-bottom: 15px; }
 
-/* =========================================
-   ПОДВАЛ
-   ========================================= */
+/*ПОДВАЛ*/
+
 .footer { 
     background: #777; 
     color: #eee; 
@@ -127,18 +123,18 @@ body {
     width: 100%; 
 }
 
-/* Выравниваем три колонки: лево, центр, право */
+/* Выравниваю*/
 .footer > div:nth-child(1) {
     text-align: left;
 }
 .footer > div:nth-child(2) {
-    text-align: center; /* Навигация будет ровно по центру */
+    text-align: center; /* Навигация по центру */
 }
 .footer > div:nth-child(3) {
-    text-align: right; /* Информация о разработчике будет прижата вправо */
+    text-align: right; /* Информация о разработчике прижата вправо */
 }
 
-/* Стили для заголовков и ссылок в подвале (это исправит фиолетовый цвет!) */
+/* Стили для подвала */
 .footer h4 { 
     color: white; 
     margin-top: 0; 
@@ -163,9 +159,7 @@ body {
     margin: 5px 0; 
 }
 
-/* =========================================
-   СТИЛИ ДЛЯ ФОРМЫ (Конференция)
-   ========================================= */
+/* СТИЛИ ДЛЯ ФОРМЫ (Конференция) */
 .conf-form { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .form-group { display: flex; flex-direction: column; }
 .form-group.full-width { grid-column: 1 / -1; }
@@ -188,9 +182,7 @@ th, td { border: 1px solid #ddd; padding: 12px; text-align: left; font-size: 14p
 th { background-color: #777; color: white; }
 tr:nth-child(even) { background-color: #f9f9f9; }
 
-/* =========================================
-   СТИЛИ ДЛЯ ФОТОГАЛЕРЕИ
-   ========================================= */
+/* СТИЛИ ДЛЯ ФОТОГАЛЕРЕИ */
 .gallery-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
