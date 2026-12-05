@@ -127,11 +127,6 @@ body {
     width: 100%; 
 }
 
-/* Добавляем выравнивание для колонок */
-.footer {
-    text-align: left; /* По умолчанию для всего подвала */
-}
-
 /* Выравниваем три колонки: лево, центр, право */
 .footer > div:nth-child(1) {
     text-align: left;
@@ -141,6 +136,31 @@ body {
 }
 .footer > div:nth-child(3) {
     text-align: right; /* Информация о разработчике будет прижата вправо */
+}
+
+/* Стили для заголовков и ссылок в подвале (это исправит фиолетовый цвет!) */
+.footer h4 { 
+    color: white; 
+    margin-top: 0; 
+    margin-bottom: 10px; 
+    font-size: 16px;
+}
+
+.footer a, 
+.footer a:visited { 
+    color: #ddd; 
+    text-decoration: none; 
+    display: block; 
+    margin-bottom: 5px; 
+}
+
+.footer a:hover { 
+    color: white; 
+    text-decoration: underline; 
+}
+
+.footer p { 
+    margin: 5px 0; 
 }
 
 /* =========================================
