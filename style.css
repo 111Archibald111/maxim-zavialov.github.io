@@ -2,10 +2,9 @@
    БАЗОВЫЕ СТИЛИ И ФОН
    ========================================= */
 html, body {
-    height: 100%;
     margin: 0;
     padding: 0;
-    overflow-x: hidden; /* Убирает горизонтальный ползунок */
+    /* Убрал height: 100%, чтобы контент не вылезал за экран */
 }
 
 body {
@@ -87,10 +86,10 @@ body {
 /* ОСНОВНОЙ КОНТЕНТ (Окно поверх фона) */
 .main-content { 
     position: relative; 
-    z-index: 10; /* Поверх кругов */
+    z-index: 10; 
     flex: 1; 
     max-width: 1300px; 
-    margin: 40px auto; /* Отступы сверху и снизу */
+    margin: 40px auto; /* Вот эти 40px сверху и снизу дают лишнюю высоту */
     padding: 40px; 
     background: white;
     border-radius: 8px;
