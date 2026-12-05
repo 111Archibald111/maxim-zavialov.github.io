@@ -3,10 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <title>Пиксель Плюс - Шаблон</title>
-    <link rel="stylesheet" href="style.css">
     <style>
         /* Стили только для этой страницы */
-        .template-layout { font-family: Arial, sans-serif; background: #e9e9e9; margin: 0; padding: 0; }
+        body { font-family: Arial, sans-serif; background: #e9e9e9; margin: 0; padding: 0; }
         .header { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background: #e9e9e9; }
         .logo-area { display: flex; align-items: center; gap: 15px; color: #555; }
         .logo-square { width: 60px; height: 60px; background: #888; }
@@ -40,7 +39,7 @@
         .footer a:hover { text-decoration: underline; }
     </style>
 </head>
-<body class="template-layout">
+<body>
     <header class="header">
         <div class="logo-area">
             <div class="logo-square"></div>
@@ -54,12 +53,9 @@
         </div>
     </header>
 
-        <nav>
+    <nav class="nav-bar">
         <ul>
-            <li><a href="index.html">Главная</a></li>
-            <li><a href="conference.html">Конференция</a></li>
-            <li><a href="task7.html">Шаблон (Задание 7)</a></li>
-            <li><a href="gallery.html">Фотогалерея</a></li>
+            <li><a href="index.html">На главную сайта</a></li> <!-- Ссылка для возврата -->
         </ul>
     </nav>
 
@@ -107,7 +103,7 @@
             info@name.ru
         </div>
         <div>
-            <a href="#">Главная</a>
+            <a href="index.html">Главная</a>
             <a href="#">Каталог</a>
             <a href="#">Доставка и оплата</a>
             <a href="#">Прайс-лист</a>
