@@ -113,8 +113,13 @@ tr:nth-child(even) { background-color: #f9f9f9; }
    СТИЛИ ДЛЯ ГЛАВНОЙ (Круги)
    ========================================= */
 .hero { 
-    position: relative; height: 300px; background: white; overflow: hidden; 
-    border-radius: 8px; margin-bottom: 30px; 
+    position: relative; 
+    height: 300px; 
+    background: white; 
+    overflow: hidden; 
+    width: 100%; /* Растягиваем на всю ширину */
+    border-bottom: 1px solid #ccc; /* Тонкая линия снизу для разделения */
+    margin-bottom: 30px; /* Отступ до белого окна с текстом */
 }
 .circle { position: absolute; border-radius: 50%; opacity: 0.6; }
 .c1 { width: 250px; height: 250px; background: #c2c2f0; left: 5%; top: 10%; }
